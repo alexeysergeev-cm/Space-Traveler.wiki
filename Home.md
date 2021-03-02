@@ -1,4 +1,4 @@
-Welcome to the Space-Traveler wiki!
+### Welcome to the Space-Traveler wiki!
 ----
 
 ## Design Documents
