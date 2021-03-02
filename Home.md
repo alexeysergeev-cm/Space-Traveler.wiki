@@ -4,7 +4,7 @@
 ## Design Documents
 ---
 
-[Space-Traveler live]()
+[Space-Traveler live](https://github.com/alexeysergeev-cm/Space-Traveler/wiki/Background-and-Overview)
 * [Background and Overview]()
 * [Architecture and Technologies]()
 * [Functionality & MVP]()
