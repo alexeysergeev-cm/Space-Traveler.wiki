@@ -2,4 +2,4 @@
 [wireframes/intro.jpg]
 
 ### Data Visualization 
-[[wireframes/main.jpg]]
+![image](https://github.com/alexeysergeev-cm/Space-Traveler/blob/main/wireframes/main.jpg)
