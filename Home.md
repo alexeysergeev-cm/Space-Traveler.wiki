@@ -6,4 +6,9 @@
 
 [Space-Traveler live]()
 * [Background and Overview]()
+* [Architecture and Technologies]()
+* [Functionality & MVP]()
+* [Wireframes]()
+* [Implementation Timeline]()
+
 
