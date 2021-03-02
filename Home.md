@@ -1,6 +1,7 @@
 Welcome to the Space-Traveler wiki!
+----
 
-# Design Documents
+## Design Documents
 ---
 
 [Space-Traveler live]()
