@@ -9,6 +9,6 @@
 * [Architecture and Technologies](https://github.com/alexeysergeev-cm/Space-Traveler/wiki/Architecture-and-Technologies)
 * [Functionality & MVP](https://github.com/alexeysergeev-cm/Space-Traveler/wiki/Functionality-%26-MVP)
 * [Wireframes](https://github.com/alexeysergeev-cm/Space-Traveler/wiki/Wireframes)
-* [Implementation Timeline]()
+* [Implementation Timeline](https://github.com/alexeysergeev-cm/Space-Traveler/wiki/Implementation-Timeline)
 
 
